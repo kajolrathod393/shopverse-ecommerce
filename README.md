@@ -5,10 +5,10 @@
 ## Setup
 
 #####
-git clone <your-repo-url>
-cd shopverse
-npm install
-npm run dev
+-git clone <your-repo-url>
+-cd shopverse
+-npm install
+-npm run dev
 
 -App runs at: http://localhost:3000
 
@@ -17,7 +17,6 @@ npm run dev
 ### Demo Credentials ###
 
 Login:
-
 Email: rahul@example.com
 Password: password123
 
@@ -70,16 +69,16 @@ No Backend
 --Used real product images instead of placeholders with deterministic assignment for consistency.
 
 Code Splitting
-Implemented lazy loading using React.lazy() and Suspense for better initial performance.
+-Implemented lazy loading using React.lazy() and Suspense for better initial performance.
 
 Admin Dashboard:
 --Visit /admin for a mock analytics dashboard. Demo mode enabled — no login required.
 
 ## Scripts ##
-npm run dev
-npm run build
-npm run preview
-npm run type-check
-npm run lint
+-npm run dev
+-npm run build
+-npm run preview
+-npm run type-check
+-npm run lint
 
 -- Built with React 18 • TypeScript • Redux Toolkit • Tailwind CSS • Vite
