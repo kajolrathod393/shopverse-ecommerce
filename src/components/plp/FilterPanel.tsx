@@ -4,7 +4,7 @@ import { useAppDispatch, useAppSelector } from '../../hooks'
 import {
   selectPlpFilters, setFilters, resetFilters, toggleBrand, toggleSize, toggleColor,
 } from '../../store/slices/plpSlice'
-import { getProductsByCategory, selectPlpCategory } from '../../store/slices/plpSlice'
+import { selectPlpCategory } from '../../store/slices/plpSlice'
 import { ALL_PRODUCTS } from '../../data/products'
 
 const SIZES   = ['XS', 'S', 'M', 'L', 'XL', 'XXL']

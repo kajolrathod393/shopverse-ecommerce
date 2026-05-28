@@ -239,7 +239,7 @@ export default function ProfilePage() {
                     </div>
                     <p className="font-semibold text-gray-900 dark:text-white">{addr.name}</p>
                     <p className="text-sm text-gray-600 dark:text-gray-400 mt-1">{addr.line1}</p>
-                    {addr.line2 && <p className="text-sm text-gray-600 dark:text-gray-400">{addr.line2}</p>}
+
                     <p className="text-sm text-gray-600 dark:text-gray-400">{addr.city}, {addr.state} - {addr.pincode}</p>
                     <p className="text-sm text-gray-500 mt-2">📞 {addr.phone}</p>
                   </div>
